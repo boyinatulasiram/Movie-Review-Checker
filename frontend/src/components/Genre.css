@@ -1,0 +1,118 @@
+/* HIGHLIGHTED GENRE FILTER COMPONENT */
+.genre {
+	background: linear-gradient(135deg, #1a1a1a 0%, #0f0f0f 100%);
+	padding: 20px;
+	border-radius: 8px;
+	box-shadow: var(--highlight-glow);
+	border: 2px solid var(--accent-blue);
+	animation: pulseBlue 2s ease-in-out infinite;
+	position: relative;
+}
+
+.genre::before {
+	content: "FILTER BY GENRE";
+	position: absolute;
+	top: -12px;
+	background: var(--accent-blue);
+	color: white;
+	padding: 4px 12px;
+	border-radius: 4px;
+	font-size: 11px;
+	font-weight: 700;
+	letter-spacing: 1px;
+}
+
+@keyframes pulseBlue {
+	0%, 100% {
+		box-shadow: 0 0 20px rgba(87, 153, 239, 0.6);
+	}
+	50% {
+		box-shadow: 0 0 30px rgba(87, 153, 239, 0.9);
+	}
+}
+
+.genre h3 {
+	color: var(--text-primary);
+	margin: 0 0 15px 0;
+	font-size: 18px;
+	font-weight: 700;
+	text-transform: uppercase;
+	letter-spacing: 1px;
+}
+
+.genre-list {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+	max-height: 400px;
+	overflow-y: auto;
+	padding-right: 5px;
+}
+
+.genre-list::-webkit-scrollbar {
+	width: 6px;
+}
+
+.genre-list::-webkit-scrollbar-track {
+	background: var(--card-bg);
+	border-radius: 3px;
+}
+
+.genre-list::-webkit-scrollbar-thumb {
+	background: var(--accent-blue);
+	border-radius: 3px;
+}
+
+.genre-list label {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	padding: 10px 12px;
+	background-color: var(--card-bg);
+	border-radius: 6px;
+	cursor: pointer;
+	transition: all 0.3s ease;
+	color: var(--text-primary);
+	font-weight: 500;
+	border: 1px solid transparent;
+}
+
+.genre-list label:hover {
+	background-color: var(--hover-bg);
+	border-color: var(--accent-blue);
+	transform: translateX(5px);
+}
+
+.genre-list input[type="checkbox"] {
+	width: 20px;
+	height: 20px;
+	cursor: pointer;
+	accent-color: var(--accent-blue);
+}
+
+.genre-list label:has(input:checked) {
+	background: linear-gradient(135deg, rgba(87, 153, 239, 0.2) 0%, rgba(87, 153, 239, 0.1) 100%);
+	border-color: var(--accent-blue);
+	font-weight: 700;
+}
+
+.active-filters {
+	margin-top: 15px;
+	padding: 10px;
+	background: rgba(87, 153, 239, 0.1);
+	border-radius: 6px;
+	border: 1px solid var(--accent-blue);
+}
+
+.active-filters-title {
+	font-size: 12px;
+	color: var(--accent-blue);
+	font-weight: 700;
+	margin-bottom: 8px;
+	text-transform: uppercase;
+}
+
+.active-filters-count {
+	color: var(--text-primary);
+	font-size: 14px;
+}

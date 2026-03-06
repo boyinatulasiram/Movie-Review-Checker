@@ -1,0 +1,30 @@
+.search {
+	display: flex;
+	align-items: center;
+}
+
+.search input {
+	width: 350px;
+	padding: 12px 20px;
+	background-color: rgba(255, 255, 255, 0.1);
+	color: var(--text-primary);
+	border: 2px solid var(--border-color);
+	border-radius: 25px;
+	font-size: 14px;
+	outline: none;
+	transition: all 0.3s ease;
+}
+
+.search input::placeholder {
+	color: var(--text-secondary);
+}
+
+.search input:focus {
+	border-color: var(--imdb-yellow);
+	background-color: rgba(255, 255, 255, 0.15);
+	box-shadow: 0 0 15px rgba(245, 197, 24, 0.3);
+}
+
+.search input:hover {
+	border-color: var(--text-secondary);
+}

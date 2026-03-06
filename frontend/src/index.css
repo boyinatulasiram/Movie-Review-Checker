@@ -1,0 +1,26 @@
+* {
+	box-sizing: border-box;
+}
+
+body {
+	margin: 0;
+	font-family: 'Roboto', 'Arial', sans-serif;
+	color: var(--text-primary);
+	background: linear-gradient(135deg, #0f0f0f 0%, #1a1a1a 100%);
+	min-height: 100vh;
+}
+
+:root {
+	--imdb-yellow: #f5c518;
+	--imdb-black: #121212;
+	--imdb-dark: #1a1a1a;
+	--text-primary: #ffffff;
+	--text-secondary: #aaaaaa;
+	--card-bg: #1f1f1f;
+	--hover-bg: #2a2a2a;
+	--border-color: #333333;
+	--accent-blue: #5799ef;
+	--success-green: #5cb85c;
+	--box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+	--highlight-glow: 0 0 20px rgba(247, 197, 24, 0.6);
+}
